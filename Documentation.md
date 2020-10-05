@@ -1,14 +1,6 @@
 # ShopBridge
 A simple web application to help track your Inventory
 
-## Installation & Usage
-```bash
-git clone https://github.com/Hvinder/ShopBridge.git
-cd ShopBridge
-npm install
-ng serve
-```
-
 ## Application Overview
 ### Mobile View
 <img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory(iPhone%206_7_8%20Plus)%20(1).png?raw=true" width="250px">
@@ -75,3 +67,13 @@ This project uses [mockAPI](https://mockapi.io) for REST APIs.
 * `GET /items/:id` Get a specific item from Inventory
 * `POST /items/:id` Add / Update an item
 * `DELETE /items/:id` Remove a specific item from Inventory
+
+## Installation & Usage
+```bash
+git clone https://github.com/Hvinder/ShopBridge.git
+cd ShopBridge
+npm install
+ng serve
+```
+## Working Demo
+[https://hvinder.github.io/ShopBridge/inventory](https://hvinder.github.io/ShopBridge/inventory)
