@@ -56,7 +56,7 @@ Most of the UI components are from [Angular Material](https://material.angular.i
 This project uses [mockAPI](https://mockapi.io) for REST APIs.
 
 ### Schema for REST APIs
-<img src="https://github.com/Hvinder/HostedFiles/blob/main/mockapi.io_projects_5f761fe3fdffe3001637f8db%20(1).png?raw=true" width="310px">
+<img src="https://github.com/Hvinder/HostedFiles/blob/main/mockapi.io_projects_5f761fe3fdffe3001637f8db%20(1).png?raw=true" width="500px">
 
 ### JSON Structure
 ```json
