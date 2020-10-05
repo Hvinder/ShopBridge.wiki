@@ -11,19 +11,19 @@ ng serve
 
 ## Application Overview
 ### Mobile View
-<img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory(iPhone%206_7_8%20Plus)%20(1).png?raw=true" width="300px">
-<img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory(iPhone%206_7_8%20Plus).png?raw=true" width="300px">
-<img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory(iPhone%206_7_8%20Plus)%20(2).png?raw=true" width="300px">
+<img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory(iPhone%206_7_8%20Plus)%20(1).png?raw=true" width="250px">
+<img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory(iPhone%206_7_8%20Plus).png?raw=true" width="250px">
+<img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory(iPhone%206_7_8%20Plus)%20(2).png?raw=true" width="250px">
 
 ### Tablet View
-<img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory(iPad).png?raw=true" width="300px">
-<img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory(iPad)%20(1).png?raw=true" width="300px">
-<img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory(iPad)%20(2).png?raw=true" width="300px">
+<img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory(iPad).png?raw=true" width="250px">
+<img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory(iPad)%20(1).png?raw=true" width="250px">
+<img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory(iPad)%20(2).png?raw=true" width="250px">
 
 ### Desktop View
-<img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory.png?raw=true" width="300px">
-<img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory%20(1).png?raw=true" width="300px">
-<img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory%20(2).png?raw=true" width="300px">
+<img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory.png?raw=true" width="250px">
+<img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory%20(1).png?raw=true" width="250px">
+<img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory%20(2).png?raw=true" width="250px">
 
 ## Items Form
 User can add Item name, Item description and Item price in the form. Optionally, adding Item image is also supported.
