@@ -17,10 +17,11 @@ A simple web application to help track your Inventory
 <img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory%20(1).png?raw=true" width="250px">
 <img src="https://github.com/Hvinder/HostedFiles/blob/main/localhost_4200_inventory%20(2).png?raw=true" width="250px">
 
-## Items Form
+## Components
+### Items Form
 User can add Item name, Item description and Item price in the form. Optionally, adding Item image is also supported.
 
-## Inventory
+### Inventory
 User can view all the items in the Inventory as cards.
 
 ***
@@ -32,7 +33,9 @@ The cards layout will depend on screen resolution of the user device. Supported 
 
 ***
 
-The cards show two action buttons. Clicking on View opens the Item details page showing all the available item details including description. Clicking on REMOVE will delete the item from Inventory!
+The cards show two action buttons:
+* View: Opens the Item details page showing all the available item details including description
+* REMOVE: Removes the item from Inventory!
 
 ## Frontend
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 8.1.2.
@@ -40,6 +43,16 @@ This project was generated with [Angular CLI](https://github.com/angular/angular
 ***
 
 Most of the UI components are from [Angular Material](https://material.angular.io/).
+
+***
+
+[RxJS](https://github.com/ReactiveX/rxjs) operators and concepts such as `Observable` are used to get data from API asynchronously.
+
+***
+
+Angular core concepts such as routing (parameterised) and services are also used.
+
+***
 
 ### Project Structure
 <img src="https://github.com/Hvinder/HostedFiles/blob/main/Screenshot%20from%202020-10-05%2022-15-30.png?raw=true" width="500px">
